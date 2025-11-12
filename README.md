@@ -1,1 +1,1 @@
-# 2-oji-u-duotis
+# 2-oji-uzduotis
